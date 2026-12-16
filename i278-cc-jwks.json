@@ -1,0 +1,21 @@
+{
+  "client_id": "https://nadavshab.github.io/cimd/i278-cc-jwks.json",
+  "client_name": "artex-i213-cc-jwks",
+  "redirect_uris": ["https://example.com/cb"],
+  "response_types": ["code"],
+  "grant_types": ["client_credentials", "authorization_code", "refresh_token"],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "n": "rVcHioJF_A3l3tbr_Z9G6nawW28EPAgxCBLl2rYljRigkK8BtrPSikS1tKsQ-INZ_EUkSdHAuKmFuDoOu-eeA1rUEiQ1ADUz4Cxb6wnFFjgNYu_nyrRqAoDym7g7keeO-8DDeqGLjtw5RYgybrJ6kHLcQuwAzOnSdhzxqzeV_enH6VMWDpMaN0xZp0-rtfv8T1F06dAKu6g09XaFKDrF6_Xi0mY7rrlI8ojDynxorvjWSsPNd4GXlqbufu365808UDZ7LgFWX74J6x7uR5jEvQSi0P0kQrudFA0PETFs0Aegm72lL2YUjXMnyjOQR5jbP8wR8YsJVJkX5GwIV0zPGQ",
+        "e": "AQAB",
+        "alg": "RS256",
+        "use": "sig",
+        "kid": "artexkey278"
+      }
+    ]
+  },
+  "scope": "mcp"
+}
