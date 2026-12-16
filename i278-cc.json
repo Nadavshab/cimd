@@ -1,0 +1,10 @@
+{
+  "client_id": "https://nadavshab.github.io/cimd/i278-cc.json",
+  "client_name": "artex-i213-cc",
+  "redirect_uris": ["https://example.com/cb"],
+  "response_types": ["code"],
+  "grant_types": ["client_credentials", "authorization_code", "refresh_token"],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks_uri": "https://httpbin.org/base64/eyJrZXlzIjpbeyJrdHkiOiJSU0EiLCJuIjoiclZjSGlvSkZfQTNsM3Ricl9aOUc2bmF3VzI4RVBBZ3hDQkxsMnJZbGpSaWdrSzhCdHJQU2lrUzF0S3NRLUlOWl9FVWtTZEhBdUttRnVEb091LWVlQTFyVUVpUTFBRFV6NEN4YjZ3bkZGamdOWXVfbnlyUnFBb0R5bTdnN2tlZU8tOEREZXFHTGp0dzVSWWd5YnJKNmtITGNRdXdBek9uU2RoenhxemVWX2VuSDZWTVdEcE1hTjB4WnAwLXJ0ZnY4VDFGMDZkQUt1NmcwOVhhRktEckY2X1hpMG1ZN3JybEk4b2pEeW54b3J2aldTc1BOZDRHWGxxYnVmdTM2NTgwOFVEWjdMZ0ZXWDc0SjZ4N3VSNWpFdlFTaTBQMGtRcnVkRkEwUEVURnMwQWVnbTcybEwyWVVqWE1ueWpPUVI1amJQOHdSOFlzSlZKa1g1R3dJVjB6UEdRIiwiZSI6IkFRQUIiLCJhbGciOiJSUzI1NiIsInVzZSI6InNpZyIsImtpZCI6ImFydGV4a2V5Mjc4In1dfQ",
+  "scope": "mcp"
+}
