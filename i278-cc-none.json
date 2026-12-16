@@ -1,0 +1,9 @@
+{
+  "client_id": "https://nadavshab.github.io/cimd/i278-cc-none.json",
+  "client_name": "artex-i213-cc-none",
+  "redirect_uris": ["https://example.com/cb"],
+  "response_types": ["code"],
+  "grant_types": ["client_credentials", "authorization_code", "refresh_token"],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp"
+}
